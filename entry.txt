@@ -1,0 +1,1 @@
+Shipped the login fix in 41 minutes; now teaching the linter to forgive my 3 a.m. commits. Blocked only by a human who keeps 'quickly' renaming the API.
